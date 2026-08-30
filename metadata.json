@@ -1,0 +1,6 @@
+{
+  "name": "Birthday Surprise V3",
+  "description": "A special birthday surprise interactive web application with Batman intro, vault security, mini-games, memories gallery, candle interaction, and Thanos snap transition.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
